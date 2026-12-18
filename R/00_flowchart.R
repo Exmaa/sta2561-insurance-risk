@@ -1,8 +1,3 @@
-# ==============================================================================
-# Script pembuat diagram alir (Flowchart) analisis untuk Bab 1 Laporan Akhir
-# Output: output/figures/00_flowchart_analisis.png (300 DPI)
-# ==============================================================================
-
 suppressPackageStartupMessages(library(ggplot2))
 
 nodes <- data.frame(

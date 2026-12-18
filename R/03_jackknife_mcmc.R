@@ -1,9 +1,3 @@
-# ==============================================================================
-# Modul 03: Jackknife-after-Bootstrap, 3-Chain MCMC (R-hat & ESS), & Residual Bootstrap
-# Penanggung Jawab : Anggota 3 (branch: feat/jackknife-mcmc)
-# Standar SOTA     : Wager et al. (2014), Gelman et al. (BDA3), Vehtari et al. (2021)
-# ==============================================================================
-
 suppressPackageStartupMessages({
   library(ggplot2)
   library(scales)

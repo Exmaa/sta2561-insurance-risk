@@ -1,9 +1,3 @@
-# ==============================================================================
-# Modul 01: Data Wrangling, Stratified Split (80/20), & EDA
-# Penanggung Jawab : Anggota 1 (branch: feat/eda)
-# Materi Kuliah    : Algoritma (#1), Wrangling (#2), Visualisasi (#3), Fungsi (#5)
-# ==============================================================================
-
 suppressPackageStartupMessages({
   library(dplyr)
   library(ggplot2)

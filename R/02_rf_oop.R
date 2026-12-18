@@ -1,9 +1,3 @@
-# ==============================================================================
-# Modul 02: Random Forest (S3 OOP), LOCO OOB, Tuning Mini, & Hold-Out Testing
-# Penanggung Jawab : Anggota 2 (branch: feat/model-oop)
-# Standar SOTA     : Breiman (2001), Duan (1983), Lei et al. (2018), Probst et al. (2019)
-# ==============================================================================
-
 suppressPackageStartupMessages({
   library(rpart, lib.loc = .Library) # rpart bawaan sistem R (aman dari DLL policy)
   library(ranger)

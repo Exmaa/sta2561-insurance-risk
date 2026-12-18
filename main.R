@@ -1,10 +1,3 @@
-# ==============================================================================
-# main.R — Pipeline Utama Mini Project STA2561 (Standar SOTA, Tanpa Over-Engineering)
-# Alur: Stratified 80/20 Split -> Train OOB (LOCO + Mini Grid Tuning)
-#       -> Hold-Out Test Evaluation (95% Boot CI + Duan Smearing)
-#       -> Jackknife-after-Bootstrap (B=1000) -> 3-Chain MCMC + Residual Bootstrap PPC
-# ==============================================================================
-
 source("R/01_wrangling_eda.R")
 source("R/02_rf_oop.R")
 source("R/03_jackknife_mcmc.R")
